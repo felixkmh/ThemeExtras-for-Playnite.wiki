@@ -24,7 +24,7 @@ public class ThemeExtrasManifest
     // Banners
     public string DefaultBannerPath { get; set; }
     // Files need to be named {SpecificationId}.png or {SpecificationId}.jpg where 
-    // {SpecificationId} needs to be replaced with the specId.
+    // {SpecificationId} needs to be replaced with the specId of a given platfrom, e.g. pc_windows.
     public string BannersBySpecIdPath { get; set; }
     // Files need to be named {PluginId}.png or {PluginId}.jpg where 
     // {PluginId} needs to be replaced with the PluginId.
