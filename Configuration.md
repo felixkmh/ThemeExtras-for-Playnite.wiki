@@ -46,6 +46,8 @@ public class ThemeExtrasManifest
 }
 ```
 
+Note: Image files in `PersistentPaths` or image files that are inside directories in `PersistentPaths` need to be loaded with the CacheOption `OnLoad`. Otherwise they cannot be overwritten when restoring files after a theme update.
+
 Example:
 ```yaml
 ThemeId: felixkmh_DesktopTheme_DH_Dawn
