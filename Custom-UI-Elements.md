@@ -83,7 +83,7 @@ Example:
 </ContentControl>
 ```
 
-## Drop-in CompletionStatus control
+## Drop-in Completion Status control
 
 An already styled `ComboBox` with animations, contribution by [Jhanlon95](https://github.com/Jhanlon95).
 
