@@ -1,3 +1,41 @@
 ## Game Properties
 
 ## Commands
+
+Commands can be bound via 
+```xml
+Command="{PluginSettings Plugin=ThemeExtras, Path=Commands.{Command}, FallbackValue={x:Null}}"
+```
+where {Command} can be one of the following options:
+|Command|CommandParameters|Description|
+|-------|----------|-----------|
+|UpdateGamesCommand| - | Update selected games|
+|ResetScoreCommand| "User\|Community\|Critic" | Reset score of selected games|
+|OpenGameAssetFolderCommand| - | Open asset folder if currently selected game|
+|OpenPlayniteSettings| - | Open Playnite settings|
+|OpenAddonWindowCommand| -| Open the Add-on browser|
+|SwitchModeCommand| - | Switch between fullscreen and desktop mode|
+|OpenPluginSettingsCommand| PluginId (`GenericPlugin.Id`) | Opens plugin settings for the plugin with PluginId|
+|OpenPluginConfigDirCommand| PluginId (`GenericPlugin.Id`) | Opens config directory for the plugin with PluginId|
+|OpenPlayniteLogCommand| - | Opens playnite.log|
+|OpenExtensionsLogCommand| - | Opens extensions.log|
+
+## Menus
+There is also a subsection for menus, intended to be used as the context menu for the background image, that provides quick access to the settings and game menu items of ExtraMetadataLoader and BackgroundChanger.
+
+Example:
+```xml
+<ContextMenu 
+    Visibility="{PluginStatus Plugin=felixkmh_Extras_Plugin, Path=IsInstalled}"
+    IsOpen="{PluginSettings Plugin=ThemeExtras, Path=Menus.IsOpen, Mode=OneWayToSource, FallbackValue={StaticResource False}}">
+    <MenuItem Header="ExtraMetadataLoader" 
+                Visibility="{PluginStatus Plugin=ExtraMetadataLoader_705fdbca-e1fc-4004-b839-1d040b8b4429, Path=IsInstalled}"
+                ItemsSource="{PluginSettings Plugin=ThemeExtras, Path=Menus.EMLGameMenuItems, FallbackValue={x:Null}}"/>
+    <MenuItem Header="BackgroundChanger" 
+                Visibility="{PluginStatus Plugin=playnite-backgroundchanger-plugin, Path=IsInstalled}"
+                ItemsSource="{PluginSettings Plugin=ThemeExtras, Path=Menus.BackgroundChangerGameMenuItems, FallbackValue={x:Null}}"/>
+    <Separator/>
+    <MenuItem Header="{DynamicResource LOCOpenMetadataFolder}" 
+                            Command="{PluginSettings Plugin=ThemeExtras, Path=Commands.OpenGameAssetFolderCommand,FallbackValue={x:Null}}"/>
+</ContextMenu>
+```
