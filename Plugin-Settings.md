@@ -21,7 +21,7 @@ where {Command} can be one of the following options:
 |OpenExtensionsLogCommand| - | Opens extensions.log|
 
 ## Menus
-There is also a subsection for menus, intended to be used as the context menu for the background image, that provides quick access to the settings and game menu items of ExtraMetadataLoader and BackgroundChanger.
+There is also a subsection for menus, intended to be used as the context menu for the background image, that provides quick access to the settings and game menu items of ExtraMetadataLoader and BackgroundChanger. The `IsOpen` property must also be bound to `Menus.IsOpen`, see the example. This prevents the menu items from being requested before the context menu actually opens.
 
 Example:
 ```xml
