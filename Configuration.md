@@ -1,7 +1,7 @@
 ## themeExtras.yaml
 
 Themes can provide an optional `themeExtras.yaml` config file in the theme root directory.
-This allows to recommend extensions that are supported by a theme, provide banner images and link icons. Each property is optional with exception for the `ThemeId`.
+This allows to recommend extensions that are supported by a theme, provide banner images and link icons. Every property is optional with exception for the `ThemeId`.
 
 ```csharp
 public class ThemeExtrasManifest
