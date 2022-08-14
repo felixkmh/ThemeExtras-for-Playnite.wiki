@@ -124,6 +124,8 @@ Examples:
 </ContentControl>
 ```
 ### Favorite
+![grafik](https://user-images.githubusercontent.com/24227002/184537723-1679cb48-1bcc-4bee-9a2f-eda12d56a07e.png)
+
 ```xml
 <ContentControl x:Name="ThemeExtras_SettableFavorite"
                 Visibility="{PluginStatus Plugin=felixkmh_Extras_Plugin, Status=Installed}">
@@ -151,6 +153,8 @@ Examples:
 </ContentControl>
 ```
 ### Hidden
+![grafik](https://user-images.githubusercontent.com/24227002/184537751-ce43c12e-3670-4b6a-b934-d968abb53e58.png)
+
 ```xml
 <ContentControl x:Name="ThemeExtras_SettableHidden"
                 Visibility="{PluginStatus Plugin=felixkmh_Extras_Plugin, Status=Installed}">
@@ -179,6 +183,8 @@ Examples:
 </ContentControl>
 ```
 ### Completion Status
+![grafik](https://user-images.githubusercontent.com/24227002/184537763-ba8dfac2-ad72-4b48-b56e-db5fb895d001.png)
+
 The `DataContext` for this control also has the `CompletionStatusOptions` properties which is an `ObservableCollection<CompletionStatus>` which contains all available completion statuses.
 
 ```xml
