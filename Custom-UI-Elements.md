@@ -32,6 +32,8 @@ Example:
 ```
 
 ## Banners
+![grafik](https://user-images.githubusercontent.com/24227002/184522125-7d7c5077-b3b1-473a-92ca-d9412b427407.png)
+
 
 Example:
 ```xml
@@ -41,6 +43,8 @@ Example:
 ```
 
 ## Links
+![grafik](https://user-images.githubusercontent.com/24227002/184522110-fd46d8ff-3a2f-455a-b9e5-b6a35552dd19.png)
+
 
 `ThemeExtras_Links` contains a `ItemsControl` that can styled by providing an implicit style as a resource of the `ContentControl`. The `ItemsSource` is bound to a `List<LinkExt>`. `LinkExt` extends `Link` by the `Icon` property and the `OpenLinkCommand`. 
 
