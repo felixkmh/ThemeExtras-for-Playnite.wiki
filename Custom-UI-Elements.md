@@ -85,7 +85,7 @@ Example:
 
 ## Drop-in Completion Status control
 
-An already styled `ComboBox` with animations, contribution by [Jhanlon95](https://github.com/Jhanlon95).
+An already styled `ComboBox` with animations. Contribution by [Jhanlon95](https://github.com/Jhanlon95).
 
 Example:
 ```xml
