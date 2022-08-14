@@ -1,21 +1,22 @@
 ## Controls Overview
 
-All custom UI elements are prefixed with `ThemeExtras_`.
+Available custom elements:
 
-| Name | Description | Details |
-| ------- | ------------| ------- |
-| `UserRating` | | |
-| `CommunityRating` | | |
-| `CriticRating` | | |
-| `SettableHidden` | | |
-| `SettableFavorite` | | |
-| `SettableUserScore` | | |
-| `SettableCompletionStatus` | | |
-| `CompletionStatusComboBox` | | |
-| `Banner` | | [Banners](#Banners) |
-| `Links` | | [Links](#Links) |
+* [`ThemeExtras_UserRating`](#User-Rating)
+* [`ThemeExtras_CommunityRating`](#Star-Ratings)
+* [`ThemeExtras_CriticRating`](#Star-Ratings)
+* [`ThemeExtras_SettableHidden`](#Star-Ratings)
+* [`ThemeExtras_SettableFavorite`](#Favorite)
+* [`ThemeExtras_SettableUserScore`](#User-Rating)
+* [`ThemeExtras_SettableCompletionStatus`](#Completion-Status)
+* [`ThemeExtras_CompletionStatusComboBox`](#Drop-in-Completion-Status-control)
+* [`ThemeExtras_Banner`](#Banners)
+* [`ThemeExtras_Links`](#Links)
 
 ## Star Ratings
+![grafik](https://user-images.githubusercontent.com/24227002/184522083-5c229b4d-c9f2-47f9-9713-cb6ad837f6c6.png)
+
+Only `ThemeExtras_UserRating` is interactive.
 
 Example:
 ```xml
