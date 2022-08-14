@@ -193,8 +193,7 @@ The `DataContext` for this control also has the `CompletionStatusOptions` proper
                 HorizontalAlignment="Left"
                 Height="40"
                 Padding="5"
-                x:Name="ThemeExtras_SettableCompletionStatus"
-                Visibility="{PluginStatus Plugin=felixkmh_Extras_Plugin, Status=Installed}">
+                x:Name="ThemeExtras_SettableCompletionStatus">
     <ContentControl.Resources>
         <Style TargetType="UserControl">
             <Setter Property="Content">
