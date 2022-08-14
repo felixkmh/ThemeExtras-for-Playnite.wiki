@@ -1,1 +1,1 @@
-(Configuration)[#Config]
+(Configuration)[#Configuration]
