@@ -20,7 +20,7 @@ where {Command} can be one of the following options:
 |-------|----------|-----------|
 |UpdateGamesCommand| - | Update selected games|
 |ResetScoreCommand| "User\|Community\|Critic" | Reset score of selected games|
-|OpenGameAssetFolderCommand| - | Open asset folder if currently selected game|
+|OpenGameAssetFolderCommand| - | Open asset folder of currently selected game|
 |OpenPlayniteSettings| - | Open Playnite settings|
 |OpenAddonWindowCommand| -| Open the Add-on browser|
 |SwitchModeCommand| - | Switch between fullscreen and desktop mode|
