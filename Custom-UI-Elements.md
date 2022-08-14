@@ -27,7 +27,7 @@ Example:
     </StackPanel.Resources>
     <ContentControl x:Name="ThemeExtras_UserRating" Visibility="{Binding UserScoreVisibility}"/>
     <ContentControl x:Name="ThemeExtras_CriticRating" Visibility="{Binding CriticScoreVisibility}"/>
-    <ContentControl x:Name="ThemeExtras_CommunityRating" Visibility="{Binding CriticScoreVisibility}"/>
+    <ContentControl x:Name="ThemeExtras_CommunityRating" Visibility="{Binding CommunityScoreVisibility}"/>
 </StackPanel>
 ```
 
