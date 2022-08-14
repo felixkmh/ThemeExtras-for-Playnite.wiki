@@ -30,6 +30,8 @@ where {Command} can be one of the following options:
 |OpenExtensionsLogCommand| - | Opens extensions.log|
 
 ## Menus
+![grafik](https://user-images.githubusercontent.com/24227002/184537667-e5cb00fe-a63b-4c7c-a966-ca888da99198.png)
+
 There is also a subsection for menus, intended to be used as the context menu for the background image, that provides quick access to the settings and game menu items of ExtraMetadataLoader and BackgroundChanger. The `IsOpen` property must also be bound to `Menus.IsOpen`, see the example. This prevents the menu items from being requested before the context menu actually opens.
 
 Example:
