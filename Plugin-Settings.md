@@ -1,5 +1,14 @@
 ## Game Properties
 
+Using the PluginSettings markup extension, some properties of the currently selected games can be changed. The lie in the `Game` subsection of the settings. `Hidden` and `Favorite` can be bound to booleans as follows:
+```xml
+IsChecked="{PluginSettings Plugin=ThemeExtras, Path=Game.Hidden, Mode=TwoWay, FallbackValue={StaticResource False}}"
+```
+And `Notes` can be bound to a string:
+```xml
+Text="{PluginSettings Plugin=ThemeExtras, Path=Game.Notes, Mode=TwoWay, FallbackValue=''}"
+```
+
 ## Commands
 
 Commands can be bound via 
