@@ -1,3 +1,5 @@
-[Configuration](https://github.com/felixkmh/ThemeExtras-for-Playnite/wiki/Configuration)
-[Custom UI Elements](https://github.com/felixkmh/ThemeExtras-for-Playnite/wiki/Custom-UI-Elements)
-[Plugin Settings](https://github.com/felixkmh/ThemeExtras-for-Playnite/wiki/Plugin-Settings)
+Themes can be provide additional configuration in the `themeExtras.yaml` file. See [Configuration](https://github.com/felixkmh/ThemeExtras-for-Playnite/wiki/Configuration).
+
+ThemeExtras also provides some custom UI elements. See [Custom UI Elements](https://github.com/felixkmh/ThemeExtras-for-Playnite/wiki/Custom-UI-Elements).
+
+In addition to the custom elements, game properties can also be changed using the `PluginSettings` markup extension. The same extensions can be used to access some commands provided by the ThemeExtras settings, like openening plugin settings by providing an id. This can also be used to enable a custom context menu for background images that allow quick access to BackgroundChanger and ExtraMetadataLoader functions. See [Plugin Settings](https://github.com/felixkmh/ThemeExtras-for-Playnite/wiki/Plugin-Settings).
