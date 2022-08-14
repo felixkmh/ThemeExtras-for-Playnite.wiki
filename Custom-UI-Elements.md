@@ -1,5 +1,3 @@
-# ThemeExtras
-
 ## Controls Overview
 
 All custom UI elements are prefixed with `ThemeExtras_`.
