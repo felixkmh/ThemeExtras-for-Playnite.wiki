@@ -1,1 +1,1 @@
-[Configuration](#Configuration)
+[Configuration](https://github.com/felixkmh/ThemeExtras-for-Playnite/wiki/Configuration)
