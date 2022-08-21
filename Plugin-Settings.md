@@ -28,7 +28,7 @@ where {Command} can be one of the following options:
 |OpenPluginConfigDirCommand| PluginId (`GenericPlugin.Id`) | Opens config directory for the plugin with PluginId|
 |OpenPlayniteLogCommand| - | Opens playnite.log|
 |OpenExtensionsLogCommand| - | Opens extensions.log|
-
+|DiscardNotificationCommand| `NotificationMessage` | Discards the `NotificationMessage` passed as the `CommandParameter` |
 ## Menus
 ![grafik](https://user-images.githubusercontent.com/24227002/184537667-e5cb00fe-a63b-4c7c-a966-ca888da99198.png)
 
