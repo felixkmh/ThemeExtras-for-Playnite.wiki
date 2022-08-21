@@ -28,7 +28,7 @@ where {Command} can be one of the following options:
 |OpenPluginConfigDirCommand| PluginId (`GenericPlugin.Id`) | Opens config directory for the plugin with PluginId|
 |OpenPlayniteLogCommand| - | Opens playnite.log|
 |OpenExtensionsLogCommand| - | Opens extensions.log|
-|DiscardNotificationCommand| `NotificationMessage` | Discards the `NotificationMessage` passed as the `CommandParameter` |
+|DiscardNotificationCommand| `NotificationMessage` | Discards the `NotificationMessage` passed as the `CommandParameter` ([Example](https://github.com/felixkmh/DH_Themes/blob/f621e6005a8ea398c6605f0bd49c904aa74338b5/source/DH_Dawn/DerivedStyles/NotificationMessage.xaml#L32-L38)). (Will be supported natively starting with Playnite 10) |
 ## Menus
 ![grafik](https://user-images.githubusercontent.com/24227002/184537667-e5cb00fe-a63b-4c7c-a966-ca888da99198.png)
 
