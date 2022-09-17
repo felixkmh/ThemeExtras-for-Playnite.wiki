@@ -33,8 +33,8 @@ where {Command} can be one of the following options:
 |SwitchToDetailsViewCommand| `Game` | Playnite 10 Only: Switches to the details view and selects the game if provided |
 |SwitchToGridViewCommand| `Game` | Playnite 10 Only: Switches to the gird view and selects the game if provided |
 |SwitchToListViewCommand| `Game` | Playnite 10 Only: Switches to the list view and selects the game if provided |
-|BackCommand| - | Limited functionality with Playnite 9. Navigates back to the previous game selection / view |
-|ForwardCommand| - | Limited functionality with Playnite 9. Navigates forward to the next game selection / view |
+|BackCommand| - | Limited functionality with Playnite 9. Navigates back to the previous game selection / view ([Example](https://github.com/felixkmh/DH_Themes/blob/c92e6fe02b0b80765aa91cbc7a36a4d09232101c/source/DH_Dawn/Views/TopPanel.xaml#L196-L222)) |
+|ForwardCommand| - | Limited functionality with Playnite 9. Navigates forward to the next game selection / view ([Example](https://github.com/felixkmh/DH_Themes/blob/c92e6fe02b0b80765aa91cbc7a36a4d09232101c/source/DH_Dawn/Views/TopPanel.xaml#L196-L222)) |
 
 ## Menus
 ![grafik](https://user-images.githubusercontent.com/24227002/184537667-e5cb00fe-a63b-4c7c-a966-ca888da99198.png)
