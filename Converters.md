@@ -15,4 +15,4 @@ Usage:
 | `PowConverter` | Base | Exponent | Base^Exponent | - |
 | `MultiplicativeInverseConverter` | Number != 0 | - | 1 / Number | - |
 | `MultiplyConverter` | Number | Multiple | Number * Multiple | - |
-| `DìvideConverter` | Number | Divisor | Number / Divisor | - |
+| `DivideConverter` | Number | Divisor | Number / Divisor | - |
