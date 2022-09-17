@@ -31,10 +31,10 @@ public class ThemeExtrasManifest
     public string BannersByPluginIdPath { get; set; }
     // Files need to be named {PlatformName}.png or {PlatformName}.jpg where 
     // {PlatformName} needs to be replaced with the platform name.
-    public string BannersByPlatformName { get; set; }
+    public string BannersByPlatformNamePath { get; set; }
     // Files need to be named {SourceName}.png or {SourceName}.jpg where 
     // {SourceName} needs to be replaced with the source name.
-    public string BannersBySourceName { get; set; }
+    public string BannersBySourceNamePath { get; set; }
     // Height with which the banners are loaded into memory. Defaults to 50.
     public int? BannerDecodeHeight { get; set; }
     // Link icons need to be named {subdomainX...subdomain1.domain.tld}.png
