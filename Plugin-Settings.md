@@ -28,7 +28,14 @@ where {Command} can be one of the following options:
 |OpenPluginConfigDirCommand| PluginId (`GenericPlugin.Id`) | Opens config directory for the plugin with PluginId|
 |OpenPlayniteLogCommand| - | Opens playnite.log|
 |OpenExtensionsLogCommand| - | Opens extensions.log|
+|OpenUrlCommand| `string`/`Uri`| Opens the given uri |
 |DiscardNotificationCommand| `NotificationMessage` | Discards the `NotificationMessage` passed as the `CommandParameter` ([Example](https://github.com/felixkmh/DH_Themes/blob/f621e6005a8ea398c6605f0bd49c904aa74338b5/source/DH_Dawn/DerivedStyles/NotificationMessage.xaml#L32-L38)). (Will be supported natively starting with Playnite 10) |
+|SwitchToDetailsViewCommand| `Game` | Playnite 10 Only: Switches to the details view and selects the game if provided |
+|SwitchToGridViewCommand| `Game` | Playnite 10 Only: Switches to the gird view and selects the game if provided |
+|SwitchToListViewCommand| `Game` | Playnite 10 Only: Switches to the list view and selects the game if provided |
+|BackCommand| - | Limited functionality with Playnite 9. Navigates back to the previous game selection / view |
+|ForwardCommand| - | Limited functionality with Playnite 9. Navigates forward to the next game selection / view |
+
 ## Menus
 ![grafik](https://user-images.githubusercontent.com/24227002/184537667-e5cb00fe-a63b-4c7c-a966-ca888da99198.png)
 
